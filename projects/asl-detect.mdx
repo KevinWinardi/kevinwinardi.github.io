@@ -20,6 +20,7 @@ import { Button } from '@/components/Button';
 import { TechStackCard } from '@/components/TechStackCard';
 import { ScreenshotGrid } from '@/components/ScreenshotGrid';
 import { ArrowUpRightIcon } from '@/components/icons/ArrowUpRightIcon';
+import { GitHubIcon } from '@/components/icons/GitHubIcon';
 
 # {frontmatter.title}
 
@@ -65,7 +66,14 @@ ASL Detect is a machine learning web app related to computer vision. It aims to 
 
 ## External Links
 
-<Button href="https://asldetect.web.app" newTab={true} title="Live Website">
-    <span>Live Website</span>
-    <ArrowUpRightIcon />
-</Button>
+<div className='flex gap-4'>
+    <Button href="https://asldetect.web.app" newTab={true} title="Live Website">
+        <span>Live Website</span>
+        <ArrowUpRightIcon />
+    </Button>
+
+    <Button href="https://github.com/KevinWinardi/asldetect" newTab={true} title="GitHub Repo">
+        <span>GitHub Repo</span>
+        <GitHubIcon />
+    </Button>
+</div>

@@ -1,4 +1,4 @@
-'client component';
+'use client';
 
 export function LinkedInIcon() {
     return (

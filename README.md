@@ -12,6 +12,8 @@ My portfolio website to display information about me and the projects I have mad
 - Next.js
 - Tailwind CSS
 - TypeScript
+- Motion
+- MDX
 
 ## Live Website
 
