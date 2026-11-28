@@ -17,6 +17,9 @@ export const metadata: Metadata = {
         siteName: 'Kevin Winardi',
         images: `/images/web/profile.jpg`,
     },
+    verification: {
+        google: 'uHOjXbHItHYiQBe6rYY_no-k3A-eZ5wdhxiMwMit3jA',
+    },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
