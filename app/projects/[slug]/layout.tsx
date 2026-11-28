@@ -20,7 +20,7 @@ export async function generateMetadata({
         },
         openGraph: {
             title: frontmatter.title,
-            description: frontmatter.description,
+            siteName: 'Kevin Winardi',
             images: `/images/projects/${slug}/${frontmatter.thumbnail}`,
         },
     };

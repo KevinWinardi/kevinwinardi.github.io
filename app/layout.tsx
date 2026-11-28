@@ -5,7 +5,7 @@ import './globals.css';
 export const metadata: Metadata = {
     title: {
         template: '%s | Kevin Winardi',
-        default: 'Kevin winardi',
+        default: 'Kevin Winardi',
     },
     description: 'Kevin Winardi portofolio website',
     icons: '/images/web/profile.jpg',
@@ -14,8 +14,6 @@ export const metadata: Metadata = {
         canonical: '/',
     },
     openGraph: {
-        title: 'Kevin Winardi',
-        description: 'Kevin Winardi portofolio website',
         siteName: 'Kevin Winardi',
         images: `/images/web/profile.jpg`,
     },

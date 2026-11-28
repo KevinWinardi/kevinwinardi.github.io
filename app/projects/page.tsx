@@ -14,7 +14,8 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Projects',
-        description: 'Projects completed by Kevin Winardi',
+        siteName: 'Kevin Winardi',
+        images: `/images/web/profile.jpg`,
     },
 };
 
