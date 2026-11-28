@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { GoogleAnalytics } from '@next/third-parties/google';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <html lang="en">
             <body className="antialiased">
                 <main className="overflow-x-hidden">{children}</main>
+                {process.env.NODE_ENV === 'production' && <GoogleAnalytics gaId="G-0Y89CY4PWG" />}
             </body>
         </html>
     );
