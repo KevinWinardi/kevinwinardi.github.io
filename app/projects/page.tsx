@@ -9,6 +9,9 @@ import { getProjectsFrontmatter } from '@/lib/project-frontmatter';
 export const metadata: Metadata = {
     title: 'Projects',
     description: 'Projects completed by Kevin Winardi',
+    alternates: {
+        canonical: '/projects',
+    },
     openGraph: {
         title: 'Projects',
         description: 'Projects completed by Kevin Winardi',

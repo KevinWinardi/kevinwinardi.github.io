@@ -15,6 +15,9 @@ export async function generateMetadata({
         title: frontmatter.title,
         description: frontmatter.description,
         keywords: frontmatter.tags.join(', '),
+        alternates: {
+            canonical: `/projects/${slug}`,
+        },
         openGraph: {
             title: frontmatter.title,
             description: frontmatter.description,

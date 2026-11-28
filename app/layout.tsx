@@ -11,9 +11,6 @@ export const metadata: Metadata = {
     metadataBase: new URL('https://kevinwinardi.github.io'),
     alternates: {
         canonical: '/',
-        languages: {
-            'en-US': '/en-US',
-        },
     },
     openGraph: {
         title: 'Kevin Winardi',
